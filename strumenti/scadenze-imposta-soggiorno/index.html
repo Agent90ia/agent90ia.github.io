@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scadenze imposta di soggiorno: Roma, Milano, Firenze — Talrena</title>
-<meta name="description" content="Quando si comunica e si versa l'imposta di soggiorno a Roma, Milano e Firenze e quando scade la dichiarazione annuale: date e fonti ufficiali verificate l'11 novembre 2026.">
+<meta name="description" content="Quando si comunica e si versa l'imposta di soggiorno a Roma, Milano e Firenze e quando scade la dichiarazione annuale: date e fonti ufficiali verificate il 2 dicembre 2026.">
 <link rel="canonical" href="https://talrena.rinveta.com/strumenti/scadenze-imposta-soggiorno/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Scadenze imposta di soggiorno: Roma, Milano, Firenze — Talrena">
-<meta property="og:description" content="Quando si comunica e si versa l'imposta di soggiorno a Roma, Milano e Firenze e quando scade la dichiarazione annuale: date e fonti ufficiali verificate l'11 novembre 2026.">
+<meta property="og:description" content="Quando si comunica e si versa l'imposta di soggiorno a Roma, Milano e Firenze e quando scade la dichiarazione annuale: date e fonti ufficiali verificate il 2 dicembre 2026.">
 <meta property="og:url" content="https://talrena.rinveta.com/strumenti/scadenze-imposta-soggiorno/">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Talrena">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Scadenze imposta di soggiorno per comune","url":"https://talrena.rinveta.com/strumenti/scadenze-imposta-soggiorno/","inLanguage":"it","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Talrena"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ogni quanto si versa l'imposta di soggiorno?","acceptedAnswer":{"@type":"Answer","text":"Dipende dal Comune. Secondo le pagine ufficiali lette l'11 novembre 2026: Roma e Milano trimestrale (entro il 16 e il 15 di gennaio, aprile, luglio e ottobre), Firenze mensile (entro il 15 del mese successivo). Verifica sempre sul sito del tuo Comune."}},{"@type":"Question","name":"Quando scade la dichiarazione annuale dell'imposta di soggiorno?","acceptedAnswer":{"@type":"Answer","text":"Il 30 giugno dell'anno successivo, in via telematica all'Agenzia delle Entrate e non al Comune, come indicato anche dal Comune di Milano."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ogni quanto si versa l'imposta di soggiorno?","acceptedAnswer":{"@type":"Answer","text":"Dipende dal Comune. Secondo le pagine ufficiali lette il 2 dicembre 2026: Roma e Milano trimestrale (entro il 16 e il 15 di gennaio, aprile, luglio e ottobre), Firenze mensile (entro il 15 del mese successivo). Verifica sempre sul sito del tuo Comune."}},{"@type":"Question","name":"Quando scade la dichiarazione annuale dell'imposta di soggiorno?","acceptedAnswer":{"@type":"Answer","text":"Il 30 giugno dell'anno successivo, in via telematica all'Agenzia delle Entrate e non al Comune, come indicato anche dal Comune di Milano."}}]}</script>
 <!--tl-css--><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="theme-color" content="#112A44"><link rel="preload" href="/assets/fonts/poppins-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/talrena.css"><!--/tl-css-->
 <style>
   .check input{margin-top:5px}
@@ -50,7 +50,7 @@
 <h1>Scadenze dell'imposta di soggiorno per il gestore: Roma, Milano, Firenze</h1>
 <p class="lead">Scegli il Comune e vedi le <strong>prossime scadenze</strong> di comunicazione, versamento e dichiarazione annuale. Funziona nel tuo browser: <strong>nessun dato viene inviato o salvato</strong>.</p>
 
-<p class="note"><strong>Verifica sempre sul sito del Comune.</strong> Date lette sulle pagine ufficiali l'<strong>11 novembre 2026</strong>; i Comuni possono cambiare regole, giorni e piattaforme, e le scadenze che cadono in un giorno festivo possono slittare: questo strumento non lo calcola. È un'informativa, non consulenza fiscale.</p>
+<p class="note"><strong>Verifica sempre sul sito del Comune.</strong> Date lette sulle pagine ufficiali il <strong>2 dicembre 2026</strong>; i Comuni possono cambiare regole, giorni e piattaforme, e le scadenze che cadono in un giorno festivo possono slittare: questo strumento non lo calcola. Per Roma le date dopo l'ultimo avviso ufficiale (16 ottobre 2026) sono quelle previste dalla regola, non confermate da un avviso. È un'informativa, non consulenza fiscale.</p>
 
 <section class="card">
 <label for="comune">Comune della struttura</label>
@@ -142,7 +142,7 @@
     var l = document.getElementById("rlist"); l.textContent = "";
     S.prossime(sel.value, today(), 4).forEach(function (x) {
       var a = document.createElement("div"); a.className = "d"; a.textContent = fmt(x.data);
-      var b = document.createElement("div"); b.textContent = (x.periodo ? "Periodo " + x.periodo + ": " : "") + x.testo;
+      var b = document.createElement("div"); b.textContent = (x.periodo ? "Periodo " + x.periodo + ": " : "") + x.testo + (x.nota ? ". Attenzione: " + x.nota + "." : "");
       l.appendChild(a); l.appendChild(b);
     });
     document.getElementById("rsrc").textContent = "Fonte: " + c.fonte + ". Verificato il " + fmt(S.VERIFIED) + ".";
